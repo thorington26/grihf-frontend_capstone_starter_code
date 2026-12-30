@@ -3,6 +3,61 @@
     font-family: "Poppins", sans-serif;
     box-sizing: border-box;
 }
+
+body {
+    background-image: url("../Img/health_bg_medium.jpg");
+}
+
+section{
+    scroll-margin-top: 80px; 
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    position: sticky;
+    padding-top: 20px;
+    width: 100%;
+    height: 80px;
+    z-index: 999;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+}
+nav ul li {
+    /* display: inline-block; */
+    padding: 0px 20px;
+}
+.nav-links li * {
+    display:inline;
+}
+
+.nav-links-left h1{
+    display: inline;
+    font-size: 24px;
+}
+
+.nav-links-right li{
+    font-size: 12px;
+}
+
+
+.nav-links-center li a {
+    font-weight: 450;
+    font-size: 12px;
+    padding: 5px;
+}
+
+.nav-button {
+    border: 1.5px solid #A003DE;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-weight: 500;
+}
+
 .hero-section {
     height: 100vh;
     padding-top: 15rem;
@@ -86,6 +141,65 @@ button {
 
 .button:hover {
     transform: scale(0.98);
+}
+
+/* Sign Up Section */
+.sign-up-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 20px; 
+}
+
+form
+{
+    padding-top: 15px;
+}
+
+input, select{
+    width:30vw;
+    padding: 5px;
+    margin-bottom: 3vh;
+}
+
+label{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.sign-up-div h1{
+    text-align: center;
+}
+
+.sign-up-div p{
+    text-align: center;
+}
+
+.sign-up-div a{
+    color: #A003DE;
+    font-weight: 600;
+
+}
+
+.form-button button {
+    display: block;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 30vw;
+}
+
+#sign-up-btn{
+    background-color: #A003DE;
+    color: white;
+}
+
+#reset-btn{
+    background-color: #f42020;
+    color: white;
 }
 
 
