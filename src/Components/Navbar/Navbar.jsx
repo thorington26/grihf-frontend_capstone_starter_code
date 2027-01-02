@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -28,14 +29,14 @@ const Navbar = () => {
   </ul>
   <ul className="nav-links nav-links-right">
     <li>
-      <a href="../Sign_Up/Sign_Up.html">
+      <Link to="/signup">
         <button className="nav-button">Sign Up</button>
-      </a>
+      </Link>
     </li>
     <li>
-      <a href="../Login/Login.html">
+      <Link to="/login">
         <button className="nav-button">Login</button>
-      </a>
+      </Link>
     </li>
   </ul>
 </nav>

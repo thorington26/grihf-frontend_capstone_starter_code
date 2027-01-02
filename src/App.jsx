@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './Components/Navbar/Navbar'; 
 import LandingPage from './Components/Landing_Page/LandingPage';
+import Sign_Up from './Components/Sign_Up/Sign_Up';
+import Login from './Components/Login/Login';
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -16,9 +18,9 @@ function App() {
             <Navbar />
             <Routes>
             {/* Add your page routes here as you build them, for example: */}
-            <Route path="/" element={<Landing_Page />} />
-            {/* <Route path="/signup" element={<SignUp />} /> */}
-            {/* <Route path="/login" element={<Login />} /> */}
+            <Route path="/" element={<LandingPage />} />
+            <Route path="/signup" element={<Sign_Up />} />
+            <Route path="/login" element={<Login />} />
             </Routes>
         </BrowserRouter>
     </div>
